@@ -44,8 +44,8 @@ datos; la API y la persistencia actúan como adaptadores externos.
 Desde PowerShell:
 
 ```powershell
-git clone https://github.com/KaiserWasTaken/Proyecto.git
-cd Proyecto
+git clone https://github.com/KaiserWasTaken/ProyectoFinalAutomatas.git
+cd ProyectoFinalAutomatas
 Copy-Item .env.example .env
 docker compose up --build
 ```
